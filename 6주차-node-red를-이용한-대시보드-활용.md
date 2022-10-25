@@ -2,7 +2,7 @@
 
 1. node-red에 접속해줍니다.
 
-![캡처2](https://user-images.githubusercontent.com/100738553/197784494-c648db9e-cdf8-4324-9171-667f5efedd54.PNG)
+<img src = "https://user-images.githubusercontent.com/100738553/197784494-c648db9e-cdf8-4324-9171-667f5efedd54.PNG" height="500px" weith= "500px"></img>
 
 2. 우측 상단 바에서 팔렛트관리에 접속 후 설치가능한 노드에서 dashboard를 검색한 뒤 dashboard-evi를 설치해줍니다.
 
