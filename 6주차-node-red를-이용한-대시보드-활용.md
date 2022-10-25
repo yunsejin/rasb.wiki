@@ -16,9 +16,9 @@
 
 6. function의 코드를 아래처럼 설정해줍니다.
 
-_**msg.payload = msg.humidity;**_
+   _**msg.payload = msg.humidity;**_
 
-_**return msg;**_
+   _**return msg;**_
 
 7. 우측 바에서 dashboard를 선택 후 +tab을 누른 뒤 +group을 클릭해줍니다.
 
