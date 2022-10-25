@@ -2,8 +2,8 @@
 
 1. 라즈베리파이 터미널에서 _**sudo apt-get install mariadb-server**_를 쳐줍니다.
 
-2. _**sudo service mysql start**_
-   _**sudo service mysql status**_
+2. _**sudo service mysql start**_<br>
+   _**sudo service mysql status**_<br>
    명령어로 마리아DB에 접속합니다.
 
 3. _**sudo mysql -u root -p**_
