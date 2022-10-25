@@ -9,7 +9,7 @@
 3. _**sudo mysql -u root -p**_<br>
    초기 비밀번호인 root로 DB에 접속합니다.
 
-4. **_set password for 'root'@'localhost'=password('****');_**<br>
+4. _**set password for 'root'@'localhost'=password('****');**_<br>
    비밀번호를 변경합니다.
 
 5. _**CREATE user 'pi'@'%' IDENTIFIED BY '****';**_<br>
@@ -23,7 +23,7 @@
    _**flush privileges;**_<br>
    계정에 권한을 부여합니다.
 
-8._** exit**_<br>
+8. _** exit**_<br>
    _**mysql -u pi -p**_<br>
    _********_<br>
    본인의 계정과 비밀번호를 입력해서 접속합니다.
@@ -63,6 +63,6 @@
 18. 다시 라즈베리파이 터미널로 본인의 db계정에 접속합니다.
 
 19. _**select * from collect_data;**_<br>
-    데이터를 확인합니다.
+    데이터를 확인합니다.<br>
 ![캡처12](https://user-images.githubusercontent.com/100738553/197839225-47bf978b-aef2-4bc4-8de9-387e99a8bc1b.PNG)
 
