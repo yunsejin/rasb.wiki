@@ -4,7 +4,8 @@
 
 1. 아래 사진과 같이 node-red에 접속해줍니다.
 
-![캡처1](https://user-images.githubusercontent.com/100738553/197781535-87b8968f-01fe-4920-9afa-9bd58bc83674.PNG)
+<img src = "https://user-images.githubusercontent.com/100738553/197781535-87b8968f-01fe-4920-9afa-9bd58bc83674.PNG" height="500px" weith= "500px"></img>
+
 
 2. 아래 사진처럼 url이 할당되면 크롬에 url을 붙혀넣기 합니다.
 
