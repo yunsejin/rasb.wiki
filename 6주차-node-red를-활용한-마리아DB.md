@@ -9,23 +9,23 @@
 3. _**sudo mysql -u root -p**_<br>
    초기 비밀번호인 root로 DB에 접속합니다.
 
-4. _**set password for 'root'@'localhost'=password('****');**_<br>
+4. _**set password for 'root'@'localhost'=password('1234');**_<br>
    비밀번호를 변경합니다.
 
-5. _**CREATE user 'pi'@'%' IDENTIFIED BY '****';**_<br>
+5. _**CREATE user 'pi'@'%' IDENTIFIED BY '1234';**_<br>
    아이디와 패스워드를 입력합니다.
 
 6. _**CREATE DATABASE pi_dht11 CHARACTER SET utf8 collate utf8_general_ci;**_<br>
    데이터베이스를 생성합니다.
 
 7. _**grant all privileges on pi_dht11.* to 'pi'@'%';**_<br>
-   _**grant all privileges on *.* to pi@'%' identified by '****';**_<br>
+   _**grant all privileges on *.* to pi@'%' identified by '1234';**_<br>
    _**flush privileges;**_<br>
    계정에 권한을 부여합니다.
 
-8. _** exit**_<br>
+8. _**exit**_<br>
    _**mysql -u pi -p**_<br>
-   _********_<br>
+   _**1234**_<br>
    본인의 계정과 비밀번호를 입력해서 접속합니다.
 
 9. _**show databases;**_<br>
