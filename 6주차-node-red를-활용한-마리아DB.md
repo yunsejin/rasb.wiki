@@ -1,4 +1,3 @@
-# 202010630 윤세진
 
 1. 라즈베리파이 터미널에서 _**sudo apt-get install mariadb-server**_를 쳐줍니다.
 
