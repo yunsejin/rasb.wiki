@@ -18,7 +18,7 @@
 6. _**CREATE DATABASE pi_dht11 CHARACTER SET utf8 collate utf8_general_ci;**_<br>
    데이터베이스를 생성합니다.
 
-7. _**grant all privileges on pi_dht11.* to 'pi'@'%';**_<br>
+7. _**grant all privileges on pi_dht11.* to 'pi'@'%'; **_<br>
    _**grant all privileges on *.* to pi@'%' identified by '1234';**_<br>
    _**flush privileges;**_<br>
    계정에 권한을 부여합니다.
