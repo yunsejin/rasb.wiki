@@ -1,4 +1,6 @@
+# node-red를 이용한 대시보드 활용
 
+## node-red 설정
 
 1. node-red에 접속해줍니다.
 
@@ -27,6 +29,8 @@
 ![캡처6](https://user-images.githubusercontent.com/100738553/197785947-e80151d9-a425-4f1d-ae76-5ebf8eba8af9.PNG)
 
 9. 위 사진 처럼 다른 gauge를 units = % , max = 100으로 설정하고 label과 name을 습도로 맞춰줍니다.
+
+## 결과값 출력
 
 10. 우측 상단에 배포하기를 누르고 대시보드에 접속합니다.
 
