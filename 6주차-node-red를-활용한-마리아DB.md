@@ -55,6 +55,22 @@
 15. 아래 사진처럼 function을 작성합니다.
 ![캡처10](https://user-images.githubusercontent.com/100738553/197838857-2b836624-0452-4a3e-9309-d4e2a13ef77f.PNG)
 
+_**var sensor = msg.topic;**_
+
+_**var timezoneOffset = new Date().getTimezoneOffset() * 60000; var timezoneDate = new Date(Date.now() - timezoneOffset); var collect_time = timezoneDate.toISOString().slice(0, 19).replace('T', ' ');**_
+
+_**var temp_c = msg.payload;**_
+
+_**var temp_f = temp_c * (9/5) +32;**_
+
+_**var humidity = msg.humidity;**_
+
+_**msg.payload = [sensor, temp_c, temp_f, humidity, collect_time]**_
+
+_**msg.topic="INSERT INTO collect_data (sensor,temp_c,temp_f,humidity,collect_time)"; msg.topic=msg.topic+"VALUES(?,?,?,?,?)";**_
+
+_**return msg;**_
+
 16. 아래 사진처럼 mysql을 설정합니다.
 
 
