@@ -1,4 +1,5 @@
-
+#  HACCP 관리시스템에 설치되는 온,습도 모니터링 시스템 개발
+## 마리아DB 설정
 1. 라즈베리파이 터미널에서 _**sudo apt-get install mariadb-server**_를 쳐줍니다.
 
 2. _**sudo service mysql start**_<br>
@@ -44,6 +45,8 @@
     _**select * from collect_data;**_<br>
     콜렉트 데이터를 삭제하고 테이블 데이터를 확인합니다.
 
+## node-red 설정
+
 13. 우측 바에 팔렛트 관리에 들어간 뒤 설치가능한 노드에서 mysql을 검색 후 node-red-node-mysql을 설치합니다.
 
 14. 아래 사진처럼 만들고 본인이 사용하는 것에 맞게 설정합니다.
@@ -60,6 +63,8 @@
 17. 우측 상단에 배포하기를 누릅니다.
 
 18. 다시 라즈베리파이 터미널로 본인의 db계정에 접속합니다.
+
+## 결과값 출력
 
 19. _**select * from collect_data;**_<br>
     데이터를 확인합니다.<br>
