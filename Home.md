@@ -6,7 +6,7 @@
 
 ## node red를 이용한 마리아DB
 
-[node red를 이용한 마리아DB](https://github.com/yunsejin/rasb/wiki/6%EC%A3%BC%EC%B0%A8-node-red%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%A7%88%EB%A6%AC%EC%95%84DB)
+[node red를 이용한 마리아DB](https://github.com/yunsejin/rasb/wiki/6%EC%A3%BC%EC%B0%A8-node-red%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A7%88%EB%A6%AC%EC%95%84DB)
 
 ## node-red를 이용한 웹캠 활용
 
