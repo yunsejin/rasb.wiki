@@ -23,3 +23,8 @@
 ## 올바른 자세로 운동을 하기 위한 운동 보조 센서
 
 [올바른 자세로 운동을 하기 위한 운동 보조 센서 계획서](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C3)
+
+
+## 올바른 자세로 운동을 하기 위한 운동 보조 센서2
+
+[올바른 자세로 운동을 하기 위한 운동 보조 센서](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C4)
