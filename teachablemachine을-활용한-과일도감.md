@@ -1,5 +1,5 @@
 1. https://teachablemachine.withgoogle.com/에 접속합니다.
-![캡처](https://user-images.githubusercontent.com/100738553/206859398-ff6bd789-87b5-49ea-bb05-487938e66728.PNG)
+<img src = "https://user-images.githubusercontent.com/100738553/206859398-ff6bd789-87b5-49ea-bb05-487938e66728.PNG" height="400px" width= "600px"></img>
 2. 이미지프로젝트에 접속합니다.
 ![캡처1](https://user-images.githubusercontent.com/100738553/206859424-e1eaa789-5ed9-49af-8667-a2c7e12f2f60.PNG)
 3. 웹캠을 누르고 디바이스 연동을 허용시킵니다.
