@@ -29,4 +29,5 @@ if(prediction[0].className == "persimmon" && prediction[0].probability.toFixed(2
 ![캡처13](https://user-images.githubusercontent.com/100738553/206859928-c15ee01f-256a-440c-b5ef-aab7fbddc6b6.PNG)
 14. 아래 사진처럼 url을 복사해서 코딩 전 프로그램을 모바일로도 확인해봅니다.
 ![캡처14](https://user-images.githubusercontent.com/100738553/206859985-0dbc4c71-5773-45c6-88d1-fec9ad48c234.PNG)
-![KakaoTalk_20221210_230602332](https://user-images.githubusercontent.com/100738553/206860004-75ee6c68-d2e3-4d2f-adf9-8fd60b649c0f.jpg)
+
+<img src = "https://user-images.githubusercontent.com/100738553/206860004-75ee6c68-d2e3-4d2f-adf9-8fd60b649c0f.jpg" height="500px" width= "400px"></img>
