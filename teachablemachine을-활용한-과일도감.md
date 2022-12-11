@@ -4,7 +4,7 @@
 ![캡처1](https://user-images.githubusercontent.com/100738553/206859424-e1eaa789-5ed9-49af-8667-a2c7e12f2f60.PNG)
 3. 웹캠을 누르고 디바이스 연동을 허용시킵니다.
 ![캡처2](https://user-images.githubusercontent.com/100738553/206859463-1e6d6823-3a6b-4bfb-8b6c-2b4baac38af9.PNG)
-4. 학습시킬 과일을 길게 눌러서 녹화하기로 학습시켜줍니다.
+4. 학습시킬 과일을 길게 눌러서 녹화하기로 학습시켜줍니다. 저는 바나나,딸기,감,귤,레몬을 학습시켰습니다.
 ![캡처3](https://user-images.githubusercontent.com/100738553/206859480-0b338725-aa86-4947-a4da-d2b2449b3cf3.PNG)
 5. 각각 과일마다 이름을 바꿔준 뒤에, 모델 학습시키기를 누릅니다.
 ![캡처4](https://user-images.githubusercontent.com/100738553/206859528-0b577d49-d140-4500-bdec-c4caa18c3568.PNG)
