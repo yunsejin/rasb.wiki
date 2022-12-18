@@ -12,19 +12,19 @@
 
 [node-red를 이용한 웹캠 활용](https://github.com/yunsejin/rasb/wiki/7%EC%A3%BC%EC%B0%A8-%EC%9B%B9%EC%BA%A0-%ED%99%9C%EC%9A%A9)
 
-## DB를 활용한 후방 감지 센서
+## 개인 프로젝트 계획서 1
 
-[DB를 활용한 후방 감지 센서 계획서](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C)
+[개인 프로젝트 계획서 1](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C)
 
-## 신호등 인프라 구축 및 신호 변경 예측
+## 개인 프로젝트 계획서 2
 
-[신호등 인프라 구축 및 신호 변경 예측 계획서](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C2)
+[개인 프로젝트 계획서 2](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C2)
 
-## 올바른 자세로 운동을 하기 위한 운동 보조 센서
+## 개인 프로젝트 계획서 3
 
-[올바른 자세로 운동을 하기 위한 운동 보조 센서 계획서](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C3)
+[개인 프로젝트 계획서 3](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C3)
 
 
-## 올바른 자세로 운동을 하기 위한 운동 보조 센서2
+## 개인 프로젝트 계획서 4
 
-[올바른 자세로 운동을 하기 위한 운동 보조 센서 계획서2](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C4)
+[개인 프로젝트 계획서 4](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C4)
