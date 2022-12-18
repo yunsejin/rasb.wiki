@@ -29,6 +29,6 @@
 
 [개인 프로젝트 계획서 4](https://github.com/yunsejin/rasb/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C4)
 
-## 
+## 과일 인식 및 설명도감 만들기
 
-[ㅇㄴ](https://github.com/yunsejin/rasb/wiki/teachablemachine%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B3%BC%EC%9D%BC%EB%8F%84%EA%B0%90)
+[과일 인식 및 설명도감 만들기](https://github.com/yunsejin/rasb/wiki/teachablemachine%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B3%BC%EC%9D%BC%EB%8F%84%EA%B0%90)
