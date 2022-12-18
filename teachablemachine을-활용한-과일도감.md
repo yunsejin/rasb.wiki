@@ -31,3 +31,13 @@ if(prediction[0].className == "persimmon" && prediction[0].probability.toFixed(2
 ![캡처14](https://user-images.githubusercontent.com/100738553/206859985-0dbc4c71-5773-45c6-88d1-fec9ad48c234.PNG)
 
 <img src = "https://user-images.githubusercontent.com/100738553/206860004-75ee6c68-d2e3-4d2f-adf9-8fd60b649c0f.jpg" height="500px" width= "400px"></img>
+
+15. https://www.netlify.com/에 들어가 로그인을 한 뒤 tm-my-image-model폴더를 드래그 앤 드롭 해줍니다.
+<img src = "https://user-images.githubusercontent.com/100738553/208307961-32a68474-1528-4125-aa09-fc3b10cf1915.PNG" height="500px" width= "400px"></img>
+
+16. deployed를 맞췄다면 왼쪽 상단에 뜬 링크에 들어갑니다.
+<img src = "https://user-images.githubusercontent.com/100738553/208307996-caae677c-41e3-4bc8-99b2-85bc5d3c5888.PNG" height="500px" width= "400px"></img>
+
+
+17. 마무리 테스트를 해줍니다.
+<img src = "https://user-images.githubusercontent.com/100738553/208308011-7a66a5ba-f918-442a-8f48-f516fffa0bf0.PNG" height="500px" width= "400px"></img>
