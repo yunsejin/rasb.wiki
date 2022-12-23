@@ -31,4 +31,4 @@
 
 ## teachablemachine을 활용한 과일도감, 과일 등급 선정
 
-[teachablemachine을 활용한 과일도감, 과일 등급 선정](https://github.com/yunsejin/rasb/wiki/teachablemachine%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B3%BC%EC%9D%BC%EB%8F%84%EA%B0%90)
+[teachablemachine을 활용한 과일도감, 과일 등급 선정](https://github.com/yunsejin/rasb/wiki/teachablemachine%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B3%BC%EC%9D%BC%EB%8F%84%EA%B0%90,-%EA%B3%BC%EC%9D%BC-%EB%93%B1%EA%B8%89-%EC%84%A0%EC%A0%95)
