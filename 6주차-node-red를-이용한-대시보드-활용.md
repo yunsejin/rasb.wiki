@@ -17,11 +17,11 @@
 5. rpi-dht22를 더블클릭하여 자신이 쓰는 rpi 센서로 변경 후 자신이 사용하는 gpio 핀번호로 변경합니다.
 
 6. function의 코드를 아래처럼 설정해줍니다.
+```diff
+msg.payload = msg.humidity;
 
-   _**msg.payload = msg.humidity;**_
-
-   _**return msg;**_
-
+return msg;
+```
 7. 우측 바에서 dashboard를 선택 후 +tab을 누른 뒤 +group을 클릭해줍니다.
 
 8. gauge의 노드를 아래 사진과 같이 설정해줍니다.
