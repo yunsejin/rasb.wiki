@@ -129,7 +129,7 @@ if(prediction[0].className == "persimmon" && prediction[0].probability.toFixed(2
 
 </body>
 </html>
-```<br>
+```
 ![캡처3](https://user-images.githubusercontent.com/100738553/209344732-a6ecd34b-3e2c-4c5b-a3bb-564213e7d123.PNG)<br><br>
 
 3. 마찬가지로 netlify에 들어가 사이트를 업로드한 뒤 테스트해줍니다.<br><br>
