@@ -47,7 +47,7 @@ if(prediction[0].className == "persimmon" && prediction[0].probability.toFixed(2
 1. 이번엔 싱싱한 바나나와 오래된 바나나를 학습시켜줍니다.<br><br>
 ![캡처](https://user-images.githubusercontent.com/100738553/209344445-b6c01cdd-7a1b-4f40-92fe-ac34701a85f0.PNG)<br><br>
 
-2. 위의 5번부터 11번까지 하고 밑의 최종 명령어를 참고하여 과일 등급 판정을 표시합니다.<br><br>
+2. 위의 5번부터 11번까지 똑같이 해주고 밑의 최종 명령어를 참고하여 과일 등급 판정을 표시합니다.<br><br>
 
 ```
 <!DOCTYPE html>
